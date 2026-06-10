@@ -14,7 +14,7 @@ db_config = {
     'host': 'localhost',           # Change to your MySQL host
     'user': 'root',       # Replace with your MySQL username
     'password': '2303',   # Replace with your MySQL password
-    'database': 'spotify_db'       # Replace with your database name
+    'database': 'test'       # Replace with your database name
 }
 
 # Connect to the database
